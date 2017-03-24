@@ -2,7 +2,7 @@
 
 * 左側の *Addon List* から *GitHub* を選択すると、右側にGitHubで公開されているアドオンの一覧が表示されます
 
-![アドオンの検索1](wiki/images/search_add-on_1.png)
+![アドオンの検索1](images/search_add-on_1.png)
 
 * 左側の *Category* を選択状態にすることで、選択したカテゴリに属するアドオンのみを表示することができます
 
