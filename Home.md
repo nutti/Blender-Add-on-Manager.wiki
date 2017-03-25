@@ -1,1 +1,4 @@
-Welcome to the Blender-Add-on-Manager-for-GitHub wiki!
+# Tutorial
+
+[English](Tutorial_EN.md)
+[Japanese](Tutorial_JP.md)
