@@ -1,4 +1,4 @@
 # Tutorial
 
-[English](Tutorial_EN.md)  
-[Japanese](Tutorial_JP.md)
+[English](Tutorial_EN)  
+[Japanese](Tutorial_JP)
